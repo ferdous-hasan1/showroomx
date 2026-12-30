@@ -1,0 +1,48 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Backups & editor temp files
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Databases & backups (runtime / showroom data)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+
+# Generated runtime artifacts (keep empty folders via .gitkeep)
+invoices/*
+!invoices/.gitkeep
+barcodes/*
+!barcodes/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Private vendor licensing keys & tooling (NEVER commit)
+vendor_licensing/
+*private*.pem
+*.lic
+
+# Bundled Windows embedded Python runtime & executables
+Lib/
+*.exe
+*.dll
+*.pyd
+python311.zip
+python.cat
+python311._pth
+LICENSE.txt
+
+# PyInstaller build artifacts
+build/
+dist/

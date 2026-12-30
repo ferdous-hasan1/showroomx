@@ -1,0 +1,59 @@
+==============================================================================
+    SHOWROOMX / FALCON EV — SHOWROOM MANAGEMENT SYSTEM (WINDOWS EDITION)
+==============================================================================
+
+Welcome to ShowroomX / Falcon EV Showroom Management System!
+This software runs 100% OFFLINE on your Windows 10 / 11 showroom PC.
+No cloud dependency, no internet required, full data privacy.
+
+------------------------------------------------------------------------------
+QUICK START INSTRUCTIONS (WINDOWS 10 / 11):
+------------------------------------------------------------------------------
+1. Extract the entire "showroomx" ZIP folder to a permanent location
+   (for example: C:\showroomx or D:\showroomx — do NOT run directly inside the ZIP).
+2. Double-click on:
+     FalconEV.exe   (or run.bat)
+
+That's it! The software opens immediately.
+* NO Python installation required.
+* NO downloads or command prompts required.
+* All required libraries are already pre-installed in this folder.
+
+------------------------------------------------------------------------------
+FIRST-TIME SHOWROOM SETUP (2 MINUTES):
+------------------------------------------------------------------------------
+1. Click "Settings" in the left sidebar menu.
+2. Fill in your Showroom Name, Address, Phone, GSTIN / Tax ID, State Code, and Bank/UPI.
+3. Click "Save All Settings" (all future invoices, PDFs, and tax logic update automatically).
+4. Open "Settings > Help & User Guide" (or click the (?) icon in the top bar anytime)
+   to keep the floating Step-by-Step Interactive User Guide open side-by-side!
+
+------------------------------------------------------------------------------
+STEP-BY-STEP ORDER (WHAT TO ADD FIRST):
+------------------------------------------------------------------------------
+1. Settings > Showroom Profile + Finance > Reports > Opening Float (Cash Drawer)
+2. Suppliers > Supplier Directory > + Add Supplier (add EV OEMs & parts vendors)
+3. Inventory > Inventory > + Add Item (set EV Scooter Initial Stock = 0; add Spare Parts)
+4. Purchases > Purchase Bills > + New Purchase Bill (add EV Scooters + VINs & Parts)
+5. Sales > POS / Sales (Bill buyers):
+   - Walk-In Customer: Keep default "Walk-in Customer", add items, pick Payment, Complete Sale.
+   - Registered Customer: Click "+" (or use Sales > Customers), pick buyer, pick EV VIN,
+     set On-Road charges / Split or Partial Pay if needed, Complete Sale & Print A4 PDF.
+
+------------------------------------------------------------------------------
+WORKSTATION ACTIVATION (OFFLINE LICENSE):
+------------------------------------------------------------------------------
+1. Go to Settings > Database & Safety > Offline Licensing.
+2. Click "Copy" beside your Machine Fingerprint and send it to your vendor.
+3. Paste the signed License Token (or click "Load .lic File...") and click
+   "Verify & Activate License Token".
+
+------------------------------------------------------------------------------
+DATA BACKUP & PORTABILITY:
+------------------------------------------------------------------------------
+All showroom records are saved inside:
+    falcon_ev.db
+
+Use "Settings > Database & Safety > Create Backup Now" or "Backup to USB / Pen Drive..."
+regularly to keep safe copies of your data.
+==============================================================================
